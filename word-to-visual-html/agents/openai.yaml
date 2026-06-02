@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word转可视化HTML"
+  short_description: "将Word报告整理为适合汇报的可视化HTML与单文件HTML"
+  default_prompt: "将当前目录中的Word文档整理成尊重原文、适合汇报的可视化HTML，并在需要时生成单文件版本。"
